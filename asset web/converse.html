@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Converse — Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#000;font-family:Inter,Arial,sans-serif}button,input{font:inherit}a{color:inherit;text-decoration:none}button,a,input{touch-action:manipulation}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #2962ff;outline-offset:4px}button{border:0;background:transparent;padding:0}img{display:block;object-fit:contain}svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}h1,h2,p{margin:0}.site{width:842px;margin:auto}.screen[hidden]{display:none!important}.canvas{position:relative;width:842px;height:595px;overflow:hidden}.abs{position:absolute}.black-button{display:flex;align-items:center;justify-content:center;background:#000;color:#fff;font-weight:300}.utility{height:46px;background:#d9d9d9;position:relative;font-size:8px;font-weight:700}.flag{position:absolute;left:18px;top:18px;width:25px;height:16px;background:linear-gradient(red 50%,white 50%)}.country{position:absolute;left:49px;top:20px;font-size:10px;font-weight:600}.utilities{position:absolute;right:14px;top:14px;display:flex;gap:20px;align-items:center}.utilities span{display:flex;gap:4px;align-items:center;max-width:65px}.utilities svg{width:17px;height:17px;flex-shrink:0}.navbar{height:62px;position:relative}.brand{position:absolute;left:31px;top:34px}.brand img{width:122px;height:14px}.navlinks{position:absolute;left:211px;top:26px;display:flex;gap:28px;font-size:14px;font-weight:900;white-space:nowrap}.navlinks a:nth-child(4){margin-left:-8px}.navlinks .sale{color:red;margin-left:-12px}.login-link{position:absolute;left:617px;top:26px;display:flex;align-items:center;gap:3px;font-size:10px;font-weight:700}.nav-favorite{position:absolute;left:700px;top:24px}.cart{position:absolute;left:744px;top:24px}.search{position:absolute;right:0;top:13px;width:55px;height:49px;background:#000;color:#fff;display:grid;place-items:center}
+.hero{height:487px}.available{left:58px;top:61px;font-size:24px;font-weight:300}.hero h1{left:58px;top:99px;width:280px;font-size:48px;font-weight:600;line-height:1.2}.tagline{left:58px;top:285px;width:200px;font-size:20px;font-weight:300;line-height:1.2}.hero-cta{left:58px;top:366px;width:188px;height:49px;font-size:16px}.hero-main{left:363px;top:61px;width:272px;height:383px}.hero-silver{left:668px;top:61px;width:130px;height:171px}.hero-brown{left:653px;top:240px;width:160px;height:169px}
+.style-title{left:46px;top:31px;font-size:32px;font-weight:700}.style-link{left:46px;top:82px;display:flex;gap:8px;align-items:center;font-size:15px;font-weight:700}.style-link svg{width:15px;height:18px}.style-cards{position:absolute;left:15px;top:119px;display:flex;gap:14px}.style-card{position:relative;width:189px;height:255px;background:#f6f6f6}.style-card:nth-child(2){margin-right:5px}.style-card:nth-child(3){margin-right:3px}.style-image{position:absolute;left:13px;top:28px;width:159px;height:154px;background:#d9d9d9;display:grid;place-items:center}.style-image img{max-width:156px;max-height:98px}.style-card strong{position:absolute;left:15px;top:198px;white-space:nowrap;font-size:20px;font-weight:900;letter-spacing:-.6px}.explore-title{left:46px;top:391px;font-size:32px}.explore{position:absolute;top:453px;width:842px;height:102px;display:grid;grid-template-columns:142px 142px 142px 1fr 1fr 1fr;grid-template-rows:51px 51px;border-top:1px solid #000;border-left:1px solid #000}.explore a{border-right:1px solid #000;border-bottom:1px solid #000;display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:15px;font-weight:700}.explore a:nth-child(-n+3){grid-row:span 2}.explore a svg{flex-shrink:0}.explore a span{max-width:90px}
+.arrival-title{left:46px;top:59px;font-size:32px;font-weight:700}.product-surface{position:absolute;top:108px;width:842px;height:444px;background:#f6f6f6}.product{position:absolute;top:151px;width:246px;height:364px}.product:nth-of-type(1){left:22px;width:237px}.product:nth-of-type(2){left:298px}.product:nth-of-type(3){left:587px;width:229px}.product-image{height:268px;background:#eee;display:flex;align-items:center;justify-content:center}.product-image img{max-width:100%;width:238px;height:194px}.product:first-of-type .product-image img{width:218px;height:190px}.product-info{position:relative;top:28px;padding-right:32px}.product:first-of-type .product-info{padding-left:10px}.product-name{font-size:15px;line-height:18px;max-width:186px;min-height:36px}.product:first-of-type .product-name{max-width:155px}.price{margin-top:9px;font-size:15px;font-weight:700}.favorite{width:26px;height:26px;display:grid;place-items:center;color:#000}.favorite svg{width:24px;height:24px}.favorite[aria-pressed=true] svg{fill:currentColor}.product .favorite{position:absolute;right:6px;top:-5px}.slide-arrow{position:absolute;top:266px;width:53px;height:53px;border-radius:50%;background:#cac8c8;border:4px solid #d9d9d9;color:#fff;display:grid;place-items:center}.slide-arrow svg{width:34px;height:34px;stroke-width:3}.previous{left:10px}.next{right:11px}
+.community-title{left:64px;top:51px;width:308px;font-size:32px;font-weight:700;line-height:39px}.community-model{left:0;top:170px;width:445px;height:425px}.statement{left:445px;top:168px;width:397px;height:183px;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:32px;font-weight:700;line-height:39px}.community-shoe{left:445px;top:351px;width:204px;height:198px;border:1px solid #000}.community-detail{left:647px;top:351px;width:195px;height:244px;border:1px solid #000}.community-favorite{position:absolute;left:453px;top:362px}.community-cta{left:499px;top:560px;width:88px;height:27px;font-size:8px}
+.auth-photo{left:15px;top:15px;width:406px;height:567px;border-radius:30px;object-fit:cover}.auth-title{left:441px;top:79px;font-size:36px;font-weight:700;line-height:44px}.auth-switch{left:445px;top:136px;font-size:12px;font-weight:300}.auth-switch a{font-weight:700}.auth-form{position:absolute;left:441px;top:200px;width:380px}.field{position:relative;height:41px;margin-bottom:12px}.field input{width:100%;height:100%;border:0;border-radius:6px;background:#d9d9d9;color:#000;font-size:14px;font-weight:300;padding:0 14px}.field input::placeholder{color:#635c5c;opacity:1}.password input{padding-right:45px}.eye{position:absolute;right:12px;top:9px;color:#635c5c}.eye svg{width:24px;height:24px}.checkbox-row{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:500;color:#918787;margin-top:12px;height:24px}.checkbox-row input{appearance:none;margin:0;width:24px;height:24px;border:1px solid #000;border-radius:6px;background:white;display:grid;place-content:center;cursor:pointer}.checkbox-row input:checked{background:#000}.checkbox-row input:checked:after{content:"";width:12px;height:7px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translateY(-2px)}.auth-submit{width:376px;height:33px;border-radius:39px;margin-top:29px;margin-left:2px;background:#000;color:white;font-size:14px;font-weight:700}.social-row{display:flex;justify-content:space-between;margin:22px 9px 0}.social{height:41px;border:1px solid #000;border-radius:6px;display:flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:300;width:100%}.google{font-size:25px;font-weight:700;color:#4285f4}.forgot{display:inline-block;margin:22px 12px 0;font-size:12px;font-weight:700}.auth-dots{position:absolute;left:143px;top:562px;display:flex;gap:10px}.auth-dots i{width:43px;height:5px;border-radius:43px;background:#594f4f}.auth-dots i.active{background:white}.signup .auth-title{left:443px;top:62px}.signup .auth-switch{left:447px;top:119px}.signup .auth-form{left:443px;top:189px}.names{display:flex;gap:12px}.names .field{width:50%}.signup .checkbox-row{font-size:10px;font-weight:300;color:#000}.signup .auth-submit{margin-top:29px}.divider{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:300;white-space:nowrap;margin:12px 8px}.divider:before,.divider:after{content:"";height:1px;background:#000;flex:1}.signup .social-row{margin-top:12px;gap:28px}.signup .social{width:169px}.notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:12px 20px;border-radius:6px;font-size:13px;z-index:10;max-width:90%;text-align:center}.notice[hidden]{display:none}a:hover{text-decoration:underline}.black-button:hover,.auth-submit:hover{background:#222;text-decoration:none}
+@media(max-width:841px){.site{margin:0;transform-origin:top left}}
+</style>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true">
+<symbol id="heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-3a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v3"/></symbol>
+<symbol id="cart" viewBox="0 0 24 24"><path d="M1 1h4l3 15h12l3-11H6"/><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M1 12h21m-7-7 7 7-7 7"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m8 3 10 9-10 9"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="truck" viewBox="0 0 24 24"><path d="M1 3h14v14H1zM15 8h4l4 5v4h-8"/><circle cx="5" cy="20" r="2"/><circle cx="19" cy="20" r="2"/></symbol>
+<symbol id="message" viewBox="0 0 24 24"><path d="M21 3H3v18l5-5h13Z"/></symbol>
+</svg>
+<div class="site" id="site">
+<header id="header">
+<div class="utility"><span class="flag"></span><span class="country">ID</span><div class="utilities"><span><svg><use href="#pin"/></svg>Lokasi Toko</span><span><svg><use href="#truck"/></svg>Lacak Pesanan</span><span><svg><use href="#message"/></svg>Bantuan</span></div></div>
+<nav class="navbar" aria-label="Navigasi utama"><a class="brand" href="#home" aria-label="Beranda"><img data-img="logo" alt="Converse"></a><div class="navlinks"><a href="#new-arrivals">Pria</a><a href="#new-arrivals">Wanita</a><a href="#new-arrivals">Anak</a><a href="#new-arrivals">Limited Edition</a><a class="sale" href="#new-arrivals">SALE</a></div><a class="login-link" href="#sign-in">Masuk <svg><use href="#user"/></svg></a><button class="favorite nav-favorite" data-favorite="navigation" aria-label="Favorit" aria-pressed="false"><svg><use href="#heart"/></svg></button><button class="cart" data-demo="Keranjang belum terhubung ke layanan toko." aria-label="Keranjang"><svg><use href="#cart"/></svg></button><button class="search" data-demo="Pencarian belum terhubung ke katalog produk." aria-label="Cari"><svg><use href="#search"/></svg></button></nav>
+</header>
+<main>
+<div class="screen" id="home">
+<section class="canvas hero"><p class="abs available">AVAILABLE NOW</p><h1 class="abs">CHUCK<br>TAYLOR LO<br>LACE</h1><p class="abs tagline">ELEVATED &amp;<br>ORNATE</p><a class="abs black-button hero-cta" href="#new-arrivals">SHOP NOW</a><img class="abs hero-main" data-img="hero" alt="Chuck Taylor Lo Lace cokelat"><img class="abs hero-silver" data-img="silver" alt="Sepatu Converse silver"><img class="abs hero-brown" data-img="brown" alt="Sepatu Converse cokelat"></section>
+<section class="canvas"><h2 class="abs style-title">Shop By Style</h2><a class="abs style-link" href="#new-arrivals"><svg><use href="#arrow"/></svg>Shop By Style</a><div class="style-cards" id="style-cards"></div><h2 class="abs explore-title">Explore Converse</h2><div class="explore" id="explore"></div></section>
+<div id="home-arrivals"></div>
+<section class="canvas"><h2 class="abs community-title">From Our<br>Community</h2><img class="abs community-model" data-img="model" alt="Komunitas Converse dengan gaya masing-masing"><div class="abs statement">Show<br>Your Own Style</div><img class="abs community-shoe" data-img="community" alt="Converse hitam bermotif bunga"><img class="abs community-detail" data-img="detail" alt="Detail bordir sepatu Converse"><button class="favorite community-favorite" data-favorite="community" aria-label="Favorit sepatu komunitas" aria-pressed="false"><svg><use href="#heart"/></svg></button><a class="abs black-button community-cta" href="#new-arrivals">SHOP NOW</a></section>
+</div>
+<div class="screen" id="new-arrivals" hidden><div id="arrival-content"></div></div>
+<section class="screen canvas auth" id="sign-in" hidden>
+<img class="abs auth-photo" data-img="signin" alt="Mengikat tali sepatu Converse putih">
+<div class="auth-dots"><i></i><i class="active"></i><i></i></div>
+<h1 class="abs auth-title">Sign in</h1><p class="abs auth-switch">or <a href="#create-an-account">Create an account</a></p>
+<form class="auth-form" data-auth>
+<div class="field"><input type="email" aria-label="Email" placeholder="Email" autocomplete="email" required></div>
+<div class="field password"><input type="password" aria-label="Password" placeholder="Enter your password" autocomplete="current-password" required><button class="eye" type="button" aria-label="Tampilkan password" aria-pressed="false"><svg><use href="#eye"/></svg></button></div>
+<label class="checkbox-row"><input type="checkbox" checked>Remember me</label>
+<button class="auth-submit" type="submit">Sign in</button>
+<div class="social-row"><button class="social" type="button" data-demo="Login Google memerlukan konfigurasi layanan autentikasi."><span class="google">G</span>Sign in with Google</button></div>
+<button class="forgot" type="button" data-demo="Pemulihan password belum terhubung ke layanan akun.">Forgotten your password?</button>
+</form></section>
+<section class="screen canvas auth signup" id="create-an-account" hidden>
+<img class="abs auth-photo" data-img="signup" alt="Sepatu Converse putih dengan kaus kaki putih"><div class="auth-dots"><i class="active"></i><i></i><i></i></div>
+<h1 class="abs auth-title">Create an account</h1><p class="abs auth-switch">Already have an account? <a href="#sign-in">Log in</a></p>
+<form class="auth-form" data-auth>
+<div class="names"><div class="field"><input aria-label="First name" placeholder="Fletcher" autocomplete="given-name" required></div><div class="field"><input aria-label="Last name" placeholder="Last name" autocomplete="family-name" required></div></div>
+<div class="field"><input type="email" aria-label="Email" placeholder="Email" autocomplete="email" required></div>
+<div class="field password"><input type="password" aria-label="Password" placeholder="Enter your password" autocomplete="new-password" minlength="8" required><button class="eye" type="button" aria-label="Tampilkan password" aria-pressed="false"><svg><use href="#eye"/></svg></button></div>
+<label class="checkbox-row"><input type="checkbox" checked required><span>I agree to the <b>Terms &amp; Conditions</b></span></label>
+<button class="auth-submit" type="submit">Create an account</button>
+<div class="divider">or register with:</div>
+<div class="social-row"><button class="social" type="button" data-demo="Pendaftaran Google memerlukan konfigurasi layanan autentikasi."><span class="google">G</span>Google</button><button class="social" type="button" data-demo="Pendaftaran Apple memerlukan konfigurasi layanan autentikasi.">Apple</button></div>
+</form></section>
+</main></div>
+<div class="notice" id="notice" role="status" hidden></div>
+<script>
+const assets = {
+  "logo": "https://framerusercontent.com/images/0jTwgJRLkSmehpxksWDQxAZ0.png?width=122&height=14&kb=2",
+  "hero": "https://framerusercontent.com/images/C4QdzdBa7iyy2mtL7iccubc4Sgk.png?width=272&height=383&kb=153",
+  "brown": "https://framerusercontent.com/images/FOIl2XO6T0Ny4PPUmMmpfpniU0.png?width=168&height=181&kb=37",
+  "silver": "https://framerusercontent.com/images/0XE9qOKh87scnQ0CU0pWqFXCZc.png?width=130&height=171&kb=36",
+  "model": "https://framerusercontent.com/images/I3Zu8W1BtsbRSlFXBzM0hUdLo.png?width=445&height=425&kb=233",
+  "community": "https://framerusercontent.com/images/Jro80oD3WWH3SiOIkxb5xPkUP1U.png?width=204&height=198&kb=32",
+  "detail": "https://framerusercontent.com/images/sg7FcGtlH402kQLko9yOlGnhk.png?width=195&height=244&kb=74",
+  "p1": "https://framerusercontent.com/images/aGV2hgMCxryNHlc0GLYe8RAus.png?width=218&height=190&kb=49",
+  "p2": "https://framerusercontent.com/images/XVrk3cv6nDLkjLTqHgl4w0W5k.png?width=232&height=190&kb=60",
+  "p3": "https://framerusercontent.com/images/LlgVeQsGDyu4Vc7op6NEW5RsRO4.png?width=238&height=194&kb=46",
+  "s1": "https://framerusercontent.com/images/9FQFBRAunqmEGPGXJ7OPYUNtdQ.png?width=156&height=84&kb=16",
+  "s2": "https://framerusercontent.com/images/2AnANvm27i3tBjvUUtIUEbH1Ahs.png?width=153&height=98&kb=16",
+  "s3": "https://framerusercontent.com/images/UdqONxFJ0X2fM3czLtwhLWtqk.png?width=145&height=97&kb=16",
+  "s4": "https://framerusercontent.com/images/ZDcxB3S1rYvNAVhMiTk7qeP7jgI.png?width=152&height=76&kb=10",
+  "signup": "https://framerusercontent.com/images/XewsRv467g1oUu4XWg7iZovsBA.png?width=406&height=567&kb=273",
+  "signin": "https://framerusercontent.com/images/wusU2LSMVvU3HBWqVDmdVUV7N8.png?width=406&height=567&kb=273"
+};
+const products=[
+{id:"run-star",name:"Run Star Trainer Stitched Suede",image:"p1"},
+{id:"chuck-lift",name:"Chuck Taylor All Star Lift Platform Heatherd Glam",image:"p2"},
+{id:"shai-silver",name:"Converse X SHAI Premium Silver",image:"p3"}
+];
+function favoriteButton(id){return '<button class="favorite" data-favorite="'+id+'" aria-label="Tambah atau hapus favorit" aria-pressed="false"><svg><use href="#heart"/></svg></button>'}
+function arrivals(){return '<section class="canvas arrivals"><h2 class="abs arrival-title">NEW ARRIVALS</h2><div class="product-surface"></div><div class="products">'+products.map(p=>'<article class="product"><div class="product-image"><img data-img="'+p.image+'" alt="'+p.name+'"></div><div class="product-info"><p class="product-name">'+p.name+'</p><p class="price">Rp. 2.222.222</p>'+favoriteButton(p.id)+'</div></article>').join('')+'</div><button class="slide-arrow previous" type="button" data-slide="-1" aria-label="Produk sebelumnya"><svg style="transform:rotate(180deg)"><use href="#chevron"/></svg></button><button class="slide-arrow next" type="button" data-slide="1" aria-label="Produk selanjutnya"><svg><use href="#chevron"/></svg></button></section>'}
+document.getElementById("home-arrivals").innerHTML=arrivals();
+document.getElementById("arrival-content").innerHTML=arrivals();
+document.getElementById("style-cards").innerHTML=["CHUCK 70","CHUCK CLASSIC","THROWBACK","LIFESTYLE"].map((s,i)=>'<a class="style-card" href="#new-arrivals"><div class="style-image"><img data-img="s'+(i+1)+'" alt="'+s+'"></div><strong>'+s+'</strong></a>').join('');
+document.getElementById("explore").innerHTML=["All Women’s","All Men’s","All Kids’s","Chuck 70","Classic Chuck","Elevation","Slips & Sandals","All Clothing","All Accessories"].map(s=>'<a href="#new-arrivals"><svg><use href="#arrow"/></svg><span>'+s+'</span></a>').join('');
+function applyImages(){document.querySelectorAll("[data-img]").forEach(img=>img.src=assets[img.dataset.img])}
+applyImages();
+let favorites=new Set();
+try{const saved=JSON.parse(localStorage.getItem("converse-favorites")||"[]");if(Array.isArray(saved))favorites=new Set(saved.filter(v=>typeof v==="string"))}catch{}
+function syncFavorites(){document.querySelectorAll("[data-favorite]").forEach(b=>b.setAttribute("aria-pressed",String(favorites.has(b.dataset.favorite))))}
+syncFavorites();
+let noticeTimer;
+function notify(message){const n=document.getElementById("notice");n.textContent=message;n.hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>n.hidden=true,4500)}
+document.addEventListener("click",event=>{
+const favorite=event.target.closest("[data-favorite]");
+if(favorite){const id=favorite.dataset.favorite;favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.setItem("converse-favorites",JSON.stringify([...favorites]))}catch{}syncFavorites()}
+const eye=event.target.closest(".eye");
+if(eye){const input=eye.parentElement.querySelector("input");const show=input.type==="password";input.type=show?"text":"password";eye.setAttribute("aria-pressed",String(show));eye.setAttribute("aria-label",show?"Sembunyikan password":"Tampilkan password")}
+const demo=event.target.closest("[data-demo]");if(demo)notify(demo.dataset.demo);
+const slide=event.target.closest("[data-slide]");
+if(slide){const grid=slide.closest(".arrivals").querySelector(".products");const cards=[...grid.children];if(slide.dataset.slide==="1")grid.append(cards[0]);else grid.prepend(cards[cards.length-1])}
+});
+document.querySelectorAll("[data-auth]").forEach(form=>form.addEventListener("submit",event=>{event.preventDefault();notify("Ini tampilan demo. Login dan pendaftaran belum terhubung ke layanan akun; data tidak dikirim atau disimpan.")}));
+function route(){const valid=["home","new-arrivals","sign-in","create-an-account"];let page=location.hash.slice(1)||"home";if(!valid.includes(page))page="home";document.querySelectorAll(".screen").forEach(s=>s.hidden=s.id!==page);document.getElementById("header").hidden=page!=="home";document.title="Converse — "+({"home":"Home","new-arrivals":"New Arrivals","sign-in":"Sign in","create-an-account":"Create an account"}[page]);window.scrollTo(0,0);scaleSite()}
+function scaleSite(){const site=document.getElementById("site");const scale=Math.min(1,window.innerWidth/842);site.style.transform=scale<1?"scale("+scale+")":"";document.body.style.height=Math.ceil(site.offsetHeight*scale)+"px"}
+window.addEventListener("hashchange",route);window.addEventListener("resize",scaleSite);window.addEventListener("load",scaleSite);route();
+</script>
+</body>
+</html>
